@@ -1,0 +1,8 @@
+# compiled files
+*.exe
+*.o
+*.out
+__pycache__/
+
+# bara dataset (generator se dobara ban jata hai)
+data/subscribers_*.csv
