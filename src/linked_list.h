@@ -80,6 +80,13 @@ public:
             if (cur->data.phone >= lo && cur->data.phone <= hi) c++;
         return c;
     }
-
+       // Fast insert at the head without the duplicate check.
+    // Use only when the keys are already known to be unique (e.g. bulk loading).
+    void insertUnchecked(const Record& r) {
+        Node* n = new Node(r);
+        n->next = head;
+        head = n;
+        count++;
+    }
     size_t size() const { return count; }
 };
