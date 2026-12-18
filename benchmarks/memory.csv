@@ -1,0 +1,13 @@
+structure,n,peak_process_mb,structure_mb
+linked_list,10000,8.01172,1.03125
+hash_table,10000,7.78125,1.1875
+avl_tree,10000,7.80469,1.19141
+linked_list,25000,10.4219,2.57812
+hash_table,25000,10.7891,2.94141
+avl_tree,25000,10.582,2.73828
+linked_list,50000,15.0078,5.03516
+hash_table,50000,15.6328,5.65625
+avl_tree,50000,15.3906,5.45312
+linked_list,100000,24.1836,10.0703
+hash_table,100000,25.2617,11.0938
+avl_tree,100000,24.8633,10.75
